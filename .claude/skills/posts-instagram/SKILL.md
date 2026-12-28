@@ -45,7 +45,7 @@ O texto é informativo e neutro. A Dra. Marina atende uma construtora, então n�
 
 Esta etapa é obrigatória e vem depois da primeira versão. Não entregue o primeiro rascunho.
 
-Depois de escrever o Texto da imagem e a Legenda, abra a skill humanizer no projeto, em `claude/skills/humanizer/SKILL.md`, e leia o arquivo. Reescreva os dois textos usando os padrões dela para tirar o jeito de texto feito por IA.
+Depois de escrever o Texto da imagem e a Legenda, abra a skill humanizer no projeto, em `.claude/skills/humanizer/SKILL.md`, e leia o arquivo. Reescreva os dois textos usando os padrões dela para tirar o jeito de texto feito por IA.
 
 A humanizer foi escrita para inglês. Aplique a mesma ideia ao português. Procure principalmente contrastes do tipo "não é isso, é aquilo", frases de efeito no fim do parágrafo, anúncios antes do ponto ("a verdade é que"), grupos de três só para dar ritmo, começos de frase repetidos, exageros, tom de propaganda, excesso de ressalvas e palavras comuns em texto de IA ("crucial", "cenário", "além disso", "vale ressaltar").
 
