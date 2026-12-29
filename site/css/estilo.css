@@ -330,6 +330,8 @@ section[id] { scroll-margin-top: 16px; }
 .rodape .marca { gap: 10px; }
 .rodape .marca .icone { color: var(--salvia); }
 .rodape .marca-nome { font-size: 20px; line-height: 26px; }
+.rodape-dados { display: flex; flex-direction: column; gap: 6px; }
+.cnpj { white-space: nowrap; }
 .rodape-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .rodape-links a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: #fff; }
 
