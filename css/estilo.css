@@ -1,0 +1,325 @@
+/* Cores, letras e cantos do design system "Consultório Dra. Marina" */
+:root {
+  --fundo: #f8f7f3;
+  --superficie: #ffffff;
+  --superficie-suave: #eef0ec;
+  --texto: #12292a;
+  --texto-suave: #54605d;
+  --verde-escuro: #12443b;
+  --verde: #35705f;
+  --salvia: #b7cfc2;
+  --menta: #dfeae4;
+  --linha: #e1e3dc;
+
+  /* Tons usados só nesta página */
+  --verde-faixa: #0f3b33;
+  --verde-profundo: #0c332c;
+
+  --titulo: "DM Serif Display", Georgia, serif;
+  --corpo: "DM Sans", system-ui, sans-serif;
+
+  --raio-p: 8px;
+  --raio-m: 18px;
+  --raio-g: 32px;
+  --raio-pilula: 999px;
+}
+
+/* Base */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 400 16px/26px var(--corpo);
+  overflow-x: hidden;
+}
+h1, h2, h3, p { margin: 0; }
+h1, h2 { font-family: var(--titulo); font-weight: 400; }
+h1 em, h2 em { font-style: italic; color: var(--verde); }
+h3 { font-size: 18px; line-height: 26px; font-weight: 700; }
+img { display: block; object-fit: cover; }
+svg { flex: none; }
+a { color: var(--verde-escuro); }
+a:hover { color: var(--verde); }
+a:focus-visible { outline: 3px solid var(--salvia); outline-offset: 3px; }
+section[id] { scroll-margin-top: 16px; }
+
+.container { width: 100%; max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.escuro { color: #fff; }
+.escuro h1 em, .escuro h2 em { color: var(--salvia); }
+
+/* Ícones: o desenho vem dos <symbol> no início do HTML */
+.icone {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icone.fino { stroke-width: 1.5; }
+.icone.grosso { stroke-width: 2; }
+.brilho { fill: currentColor; }
+.circulo {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--menta);
+  color: var(--verde);
+}
+
+/* Botões */
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 26px;
+  border: 0;
+  border-radius: var(--raio-pilula);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.botao-primario, .botao-primario:hover { color: #fff; }
+.botao-primario { background: var(--verde-escuro); }
+.botao-primario:hover { background: var(--verde-profundo); }
+.botao-claro, .botao-claro:hover { color: var(--verde-escuro); }
+.botao-claro { gap: 14px; min-height: 56px; padding-right: 8px; background: #fff; }
+.botao-claro:hover { background: var(--menta); }
+.botao-claro .circulo { background: var(--verde-escuro); color: #fff; }
+.botao-contorno, .botao-contorno:hover { color: #fff; }
+.botao-contorno { min-height: 58px; padding: 0 24px; border: 1px solid rgba(255, 255, 255, .6); }
+.botao-contorno:hover { background: rgba(255, 255, 255, .12); }
+
+/* Etiquetas acima dos títulos */
+.etiqueta { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--verde); }
+.escuro .etiqueta { color: var(--menta); }
+.escuro .etiqueta .brilho { color: var(--salvia); }
+.sobretitulo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--verde);
+}
+.escuro .sobretitulo { color: var(--menta); }
+.sobretitulo.tracos::before, .sobretitulo.tracos::after, .sobretitulo.traco::after {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background: var(--salvia);
+}
+.cabecalho { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+.cabecalho h2 { font-size: 44px; line-height: 52px; }
+
+/* Destaque */
+.destaque { position: relative; overflow: hidden; background: var(--verde-escuro); }
+.destaque-foto { position: absolute; top: 0; right: 0; width: 62%; height: 100%; object-position: 50% 22%; }
+.destaque-veu {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #12443b 0%, #12443b 36%, rgba(18, 68, 59, .82) 48%, rgba(18, 68, 59, .25) 66%, rgba(18, 68, 59, .05) 100%);
+}
+.destaque::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 160px;
+  background: linear-gradient(0deg, rgba(18, 68, 59, .55), rgba(18, 68, 59, 0));
+}
+.destaque .container { position: relative; z-index: 2; }
+
+.topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; }
+.marca, .marca:hover { color: #fff; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.marca-texto { display: flex; flex-direction: column; line-height: 1.1; }
+.marca-nome { font-family: var(--titulo); font-size: 22px; }
+.marca-cargo { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--menta); }
+.menu { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.menu a { padding: 10px 16px; border-radius: var(--raio-pilula); font-size: 14px; font-weight: 500; color: #fff; text-decoration: none; }
+.menu a:hover { background: rgba(255, 255, 255, .14); }
+.menu a[aria-current] { font-weight: 700; box-shadow: inset 0 -2px 0 var(--salvia); }
+.topo .botao { gap: 12px; min-height: 48px; padding: 0 6px 0 20px; font-size: 14px; }
+.topo .circulo { width: 36px; height: 36px; }
+
+.destaque-corpo { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 40px; padding: 56px 0 72px; }
+.destaque-texto { flex: 0 1 600px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.destaque-texto .etiqueta { font-size: 15px; }
+.destaque h1 { font-size: 62px; line-height: 68px; letter-spacing: -.01em; }
+.destaque-texto > p { max-width: 500px; font-size: 18px; line-height: 29px; color: var(--menta); }
+.acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.assinatura { display: flex; align-items: center; gap: 14px; padding-top: 16px; }
+.assinatura img { width: 56px; height: 56px; border: 2px solid #fff; border-radius: 50%; object-position: 52% 30%; }
+.assinatura div { display: flex; flex-direction: column; line-height: 1.3; }
+.assinatura strong { font-size: 15px; }
+.assinatura span { font-size: 13px; color: var(--menta); }
+
+.resumo {
+  flex: 0 0 300px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: var(--raio-m);
+  background: rgba(18, 68, 59, .62);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.resumo-topo { display: flex; align-items: center; gap: 12px; font-size: 14px; line-height: 19px; font-weight: 500; }
+.resumo .circulo { width: 42px; height: 42px; color: var(--verde-escuro); }
+.resumo-item { display: flex; flex-direction: column; gap: 2px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .22); font-size: 13px; color: var(--menta); }
+.resumo-item strong { font: 400 34px/40px var(--titulo); color: #fff; }
+
+/* Estética dental */
+.estetica { position: relative; overflow: hidden; background: var(--verde-faixa); }
+.estetica::before, .contato-faixa::before { content: ""; position: absolute; border-radius: 50%; background: var(--verde); }
+.estetica::before { left: -160px; bottom: -220px; width: 520px; height: 520px; opacity: .25; }
+.estetica .container { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 64px; padding-bottom: 72px; }
+.estetica-texto { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 18px; color: var(--menta); }
+.estetica h2, .contato h2 { font-size: 46px; line-height: 52px; color: #fff; }
+.estetica-texto p { font-size: 17px; line-height: 28px; }
+.estetica-texto p.nota { font-size: 14px; line-height: 22px; }
+.estetica .botao { align-self: flex-start; gap: 12px; min-height: 50px; padding: 0 8px 0 20px; font-size: 14px; }
+.estetica .botao .circulo { width: 34px; height: 34px; border: 1px solid rgba(255, 255, 255, .7); background: none; color: #fff; }
+
+.cartoes { flex: 2 1 620px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px; align-items: center; }
+.cartao {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: var(--raio-m);
+  background: rgba(255, 255, 255, .07);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.cartao:hover { transform: translateY(-4px); box-shadow: 0 20px 44px rgba(0, 0, 0, .18); }
+.cartao-arte { position: relative; height: 170px; display: flex; align-items: center; justify-content: center; background: var(--menta); color: var(--verde); }
+.cartao-arte > .icone { fill: #fff; stroke-width: .8; }
+.cartao-texto { display: flex; flex-direction: column; gap: 6px; padding: 20px; }
+.cartao h3 { font-size: 17px; line-height: 24px; }
+.cartao p { font-size: 14px; line-height: 21px; color: var(--menta); }
+.cartao-principal, .cartao-principal:hover { transform: translateY(-14px); }
+.cartao-principal { border: 0; background: var(--salvia); color: var(--texto); box-shadow: 0 24px 50px rgba(0, 0, 0, .25); }
+.cartao-principal p { color: var(--texto); }
+.cartao-principal .cartao-arte { height: 190px; }
+.cartao-principal .circulo { position: absolute; left: 14px; top: 14px; background: var(--verde-escuro); color: #fff; }
+
+/* Quem vai cuidar de você */
+.quem { display: flex; flex-wrap: wrap; align-items: center; gap: 56px; padding-top: 80px; padding-bottom: 64px; }
+.quem-texto { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.quem h2 { font-size: 50px; line-height: 56px; }
+.quem-texto > p { font-size: 17px; line-height: 28px; color: var(--texto-suave); }
+.diferenciais { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 20px; padding-top: 12px; }
+.diferenciais > div { display: flex; flex-direction: column; gap: 10px; font-size: 13px; line-height: 18px; color: var(--texto-suave); }
+.diferenciais .circulo { width: 52px; height: 52px; }
+.diferenciais .icone { stroke-width: 1.5; }
+.diferenciais strong { font-size: 16px; line-height: 21px; color: var(--texto); }
+.quem-foto { flex: 1.2 1 460px; min-width: 0; position: relative; }
+.quem-foto img { width: 100%; height: auto; aspect-ratio: 16 / 11; object-position: 50% 20%; border-radius: var(--raio-g); background: var(--menta); }
+.selo {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: var(--raio-m);
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(18, 68, 59, .18);
+}
+.selo div { display: flex; flex-direction: column; font-size: 13px; line-height: 1.25; color: var(--texto-suave); }
+.selo strong { font-size: 14px; color: var(--texto); }
+
+/* Para quem é */
+.para-quem { padding-top: 32px; padding-bottom: 64px; }
+.para-quem-caixa { display: flex; flex-direction: column; align-items: center; gap: 32px; padding: 48px; border-radius: var(--raio-g); background: var(--superficie-suave); text-align: center; }
+.para-quem .cabecalho { gap: 10px; }
+.para-quem h2 { max-width: 720px; font-size: 38px; line-height: 46px; }
+.motivos { width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; text-align: left; }
+.motivos > div { display: flex; align-items: center; gap: 16px; padding: 24px; border-radius: var(--raio-m); background: #fff; line-height: 24px; }
+.motivos .circulo { width: 44px; height: 44px; }
+.para-quem .fecho { font: 400 24px/32px var(--titulo); color: var(--verde-escuro); }
+
+/* Prevenção e clínica geral */
+.prevencao { display: flex; flex-direction: column; gap: 24px; padding-top: 32px; padding-bottom: 64px; }
+.prevencao-topo { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; }
+.prevencao h2 { margin-bottom: 6px; font-size: 34px; line-height: 42px; }
+.prevencao-topo p { color: var(--texto-suave); }
+.link-seta { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 700; text-decoration: none; }
+.link-seta .icone, .botao-primario .icone { stroke-width: 1.8; }
+.servicos { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+.servico { display: flex; flex-direction: column; gap: 12px; padding: 24px; border: 1px solid var(--linha); border-radius: var(--raio-m); background: #fff; }
+.servico-topo { display: flex; align-items: center; gap: 14px; }
+.servico .icone { color: var(--verde); stroke-width: 1.2; }
+.servico h3 { line-height: 24px; }
+.servico p { font-size: 15px; line-height: 23px; color: var(--texto-suave); }
+.urgencias { gap: 10px; border: 0; background: var(--verde-escuro); color: #fff; }
+.urgencias .icone { color: var(--salvia); stroke-width: 1.3; }
+.urgencias p, .urgencias a { color: #fff; }
+.urgencias a { font-weight: 700; white-space: nowrap; }
+.urgencias p.nota { font-size: 13px; line-height: 19px; color: var(--menta); }
+
+/* Como funciona */
+.como { display: flex; flex-direction: column; align-items: center; gap: 40px; padding-top: 80px; padding-bottom: 64px; }
+.passos { width: 100%; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.passos li { display: flex; flex-direction: column; gap: 12px; padding: 32px; border-radius: var(--raio-m); background: var(--superficie-suave); }
+.passos .circulo { width: 52px; height: 52px; background: var(--verde-escuro); color: #fff; font-family: var(--titulo); font-size: 24px; }
+.passos p { color: var(--texto-suave); }
+
+/* Dúvidas */
+.duvidas { display: flex; flex-direction: column; gap: 40px; padding-top: 64px; padding-bottom: 64px; }
+.perguntas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 0 48px; }
+.perguntas > div { display: flex; flex-direction: column; gap: 8px; padding: 24px 0; border-top: 1px solid var(--linha); }
+.perguntas p { color: var(--texto-suave); }
+
+/* Contato */
+.contato { padding: 32px 24px 0; }
+.contato-faixa { position: relative; overflow: hidden; max-width: 1200px; margin: 0 auto; border-radius: var(--raio-g) var(--raio-g) 0 0; background: var(--verde-escuro); }
+.contato-faixa::before { left: 30%; bottom: -200px; width: 460px; height: 460px; opacity: .35; }
+.contato-corpo { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding: 64px 48px; }
+.contato-texto { flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.contato-texto p { font-size: 17px; line-height: 28px; color: var(--menta); }
+.dente-luz { margin-top: 8px; color: var(--menta); stroke-width: .6; filter: drop-shadow(0 0 10px rgba(183, 207, 194, .85)); }
+.agenda { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; padding: 32px; border-radius: var(--raio-m); background: #fff; color: var(--texto); box-shadow: 0 24px 60px rgba(0, 0, 0, .2); }
+.agenda h3 { display: flex; align-items: center; gap: 10px; font-size: 20px; line-height: 28px; }
+.agenda h3 .icone, .dados .icone { color: var(--verde); }
+.dados { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.dados > * { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border: 1px solid var(--linha); border-radius: var(--raio-p); font-size: 14px; line-height: 20px; color: var(--texto); text-decoration: none; }
+.agenda .botao { min-height: 54px; }
+
+/* Rodapé */
+.rodape { background: var(--verde-profundo); color: var(--menta); font-size: 13px; line-height: 18px; }
+.rodape .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 32px; padding-bottom: 32px; }
+.rodape .marca { gap: 10px; }
+.rodape .marca .icone { color: var(--salvia); }
+.rodape .marca-nome { font-size: 20px; line-height: 26px; }
+
+/* Telas menores */
+@media (max-width: 820px) {
+  .destaque-foto { width: 100%; opacity: .35; }
+  .destaque-veu { background: rgba(18, 68, 59, .78); }
+}
+
+@media (max-width: 520px) {
+  .para-quem-caixa { padding: 40px 20px; }
+  .contato { padding-left: 12px; padding-right: 12px; }
+  .contato-corpo { padding: 48px 16px; }
+  .agenda { padding: 24px 20px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cartao { transition: none; }
+  .cartao:not(.cartao-principal):hover { transform: none; }
+}

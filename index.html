@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consultório Dra. Marina Costa</title>
+  <meta name="description" content="Na primeira consulta, a Dra. Marina ouve você, faz o exame clínico e monta um plano de tratamento para o seu caso. Com calma e sem pressa, em São Paulo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <!-- Desenhos dos ícones, usados na página com <use> -->
+  <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+    <symbol id="i-dente" viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2 .8 3.4 1.3 5.2.5 1.9.6 4.2 1.2 6.3.4 1.4 1 2.2 1.8 2.2 1.3 0 1.4-2 1.8-3.6.3-1.3.8-2.4 1.9-2.4s1.6 1.1 1.9 2.4c.4 1.6.5 3.6 1.8 3.6.8 0 1.4-.8 1.8-2.2.6-2.1.7-4.4 1.2-6.3.5-1.8 1.3-3.2 1.3-5.2C21 4.8 19.2 3 17 3c-1.9 0-3 1-5 1S8.9 3 7 3z"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-brilho" viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></symbol>
+    <symbol id="i-coracao" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></symbol>
+    <symbol id="i-clareamento" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+    <symbol id="i-implante" viewBox="0 0 24 24"><path d="M7 3h10c1.5 0 2.5 1.2 2.2 2.6L18.5 9H5.5L4.8 5.6C4.5 4.2 5.5 3 7 3z"/><path d="M9 12h6M9.5 15h5M10 18h4M10.5 21h3" fill="none"/></symbol>
+    <symbol id="i-lente" viewBox="0 0 24 24"><path d="M7 4h10a2 2 0 0 1 2 2v9a7 7 0 0 1-14 0V6a2 2 0 0 1 2-2z"/><path d="M9 4v7a3 3 0 0 0 6 0V4" fill="none"/></symbol>
+    <symbol id="i-prancheta" viewBox="0 0 24 24"><path d="M9 3h6v4H9zM7 5H5v16h14V5h-2M9 12h6M9 16h4"/></symbol>
+    <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V7z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-conversa" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+    <symbol id="i-cronometro" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></symbol>
+    <symbol id="i-pergunta" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></symbol>
+    <symbol id="i-gota" viewBox="0 0 24 24"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></symbol>
+    <symbol id="i-canal" viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2 .8 3.4 1.3 5.2.5 1.9.6 4.2 1.2 6.3.4 1.4 1 2.2 1.8 2.2 1.3 0 1.4-2 1.8-3.6.3-1.3.8-2.4 1.9-2.4s1.6 1.1 1.9 2.4c.4 1.6.5 3.6 1.8 3.6.8 0 1.4-.8 1.8-2.2.6-2.1.7-4.4 1.2-6.3.5-1.8 1.3-3.2 1.3-5.2C21 4.8 19.2 3 17 3c-1.9 0-3 1-5 1S8.9 3 7 3z"/><path d="M12 7v6"/></symbol>
+    <symbol id="i-telefone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></symbol>
+    <symbol id="i-local" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  </svg>
+
+  <!-- Destaque -->
+  <section id="topo" class="destaque escuro">
+    <img class="destaque-foto" src="img/dra-marina-consultorio.jpg" alt="Dra. Marina Costa sorrindo no consultório">
+    <div class="destaque-veu"></div>
+    <div class="container">
+      <header class="topo">
+        <a class="marca" href="#topo">
+          <svg class="icone fino" width="34" height="34" aria-hidden="true"><use href="#i-dente"/></svg>
+          <span class="marca-texto">
+            <span class="marca-nome">Dra. Marina Costa</span>
+            <span class="marca-cargo">Cirurgiã-dentista</span>
+          </span>
+        </a>
+        <nav class="menu" aria-label="Menu principal">
+          <a href="#topo" aria-current="page">Início</a>
+          <a href="#estetica">Tratamentos</a>
+          <a href="#quem">Sobre</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <a class="botao botao-claro" href="https://wa.me/5511974538751?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20tenho%20interesse%20nos%20servi%C3%A7os%20da%20Dra.%20Marina." target="_blank" rel="noopener">Agendar avaliação <span class="circulo"><svg class="icone grosso" width="16" height="16" aria-hidden="true"><use href="#i-seta"/></svg></span></a>
+      </header>
+
+      <div class="destaque-corpo">
+        <div class="destaque-texto">
+          <span class="etiqueta"><svg class="brilho" width="18" height="18" aria-hidden="true"><use href="#i-brilho"/></svg> Atendimento com calma, em São Paulo</span>
+          <h1>Antes de tratar, <em>a gente entende o seu sorriso</em></h1>
+          <p>Na primeira consulta, a Dra. Marina ouve você, faz o exame clínico e monta um plano de tratamento para o seu caso. Com calma e sem pressa, em São Paulo.</p>
+          <div class="acoes">
+            <a class="botao botao-claro" href="https://wa.me/5511974538751?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20tenho%20interesse%20nos%20servi%C3%A7os%20da%20Dra.%20Marina." target="_blank" rel="noopener">Agendar minha avaliação <span class="circulo"><svg class="icone grosso" width="18" height="18" aria-hidden="true"><use href="#i-seta"/></svg></span></a>
+            <a class="botao botao-contorno" href="#estetica">Ver tratamentos</a>
+          </div>
+          <div class="assinatura">
+            <img src="img/dra-marina-consultorio.jpg" alt="">
+            <div>
+              <strong>Dra. Marina Costa</strong>
+              <span>Cirurgiã-dentista · CRO-SP 555999</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="resumo">
+          <div class="resumo-topo"><span class="circulo"><svg class="icone" width="20" height="20" aria-hidden="true"><use href="#i-coracao"/></svg></span> Cuidado sem pressa, do começo ao fim</div>
+          <div class="resumo-item"><strong>3 anos</strong> de consultório próprio</div>
+          <div class="resumo-item"><strong>2 convênios</strong> Sul América e Bradesco</div>
+          <div class="resumo-item"><strong>9h às 18h</strong> de segunda a sexta</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Estética dental -->
+  <section id="estetica" class="estetica escuro">
+    <div class="container">
+      <div class="estetica-texto">
+        <span class="etiqueta"><svg class="brilho" width="16" height="16" aria-hidden="true"><use href="#i-brilho"/></svg> Tratamentos</span>
+        <h2>Estética <em>dental</em></h2>
+        <p>Cada tratamento é planejado de acordo com o seu sorriso, buscando naturalidade.</p>
+        <p class="nota">A indicação de cada tratamento depende da avaliação.</p>
+        <a class="botao botao-contorno" href="#prevencao">Ver todos os tratamentos <span class="circulo"><svg class="icone grosso" width="14" height="14" aria-hidden="true"><use href="#i-seta"/></svg></span></a>
+      </div>
+      <div class="cartoes">
+        <div class="cartao">
+          <div class="cartao-arte"><svg class="icone" width="80" height="80" aria-hidden="true"><use href="#i-clareamento"/></svg></div>
+          <div class="cartao-texto">
+            <h3>Clareamento dental</h3>
+            <p>Para clarear a cor dos dentes.</p>
+          </div>
+        </div>
+        <div class="cartao cartao-principal">
+          <div class="cartao-arte"><span class="circulo"><svg class="icone" width="20" height="20" aria-hidden="true"><use href="#i-dente"/></svg></span> <svg class="icone" width="90" height="90" aria-hidden="true"><use href="#i-implante"/></svg></div>
+          <div class="cartao-texto">
+            <h3>Implantes</h3>
+            <p>Um pino de titânio fixado no osso, com uma prótese, para repor dentes ausentes.</p>
+          </div>
+        </div>
+        <div class="cartao">
+          <div class="cartao-arte"><svg class="icone" width="80" height="80" aria-hidden="true"><use href="#i-lente"/></svg></div>
+          <div class="cartao-texto">
+            <h3>Lentes de contato dental</h3>
+            <p>Lâminas finas de porcelana ou resina para corrigir cor, forma e alinhamento.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quem vai cuidar de você -->
+  <section id="quem" class="quem container">
+    <div class="quem-texto">
+      <span class="etiqueta"><svg class="brilho" width="16" height="16" aria-hidden="true"><use href="#i-brilho"/></svg> Quem vai cuidar de você</span>
+      <h2>Dra. Marina <em>Costa</em></h2>
+      <p>Depois de vários anos atendendo em clínicas, a Dra. Marina abriu o próprio consultório há três anos. É um espaço pequeno, com secretária e auxiliar, pensado para um atendimento organizado e acolhedor.</p>
+      <div class="diferenciais">
+        <div><span class="circulo"><svg class="icone" width="24" height="24" aria-hidden="true"><use href="#i-prancheta"/></svg></span> <strong>Avaliação completa</strong> Você conta o que incomoda</div>
+        <div><span class="circulo"><svg class="icone" width="24" height="24" aria-hidden="true"><use href="#i-lupa"/></svg></span> <strong>Exame clínico</strong> Com calma e sem pressa</div>
+        <div><span class="circulo"><svg class="icone" width="24" height="24" aria-hidden="true"><use href="#i-escudo"/></svg></span> <strong>Plano individualizado</strong> Pensado para o seu caso</div>
+      </div>
+    </div>
+    <div class="quem-foto">
+      <img src="img/dra-marina-atendimento.jpg" alt="Dra. Marina Costa de jaleco branco e máscara no consultório">
+      <div class="selo">
+        <div><strong>Primeiro, ouvir você</strong> Depois, o plano para o seu caso</div>
+        <span class="circulo"><svg class="icone" width="20" height="20" aria-hidden="true"><use href="#i-conversa"/></svg></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Para quem é -->
+  <section class="para-quem container">
+    <div class="para-quem-caixa">
+      <div class="cabecalho">
+        <span class="sobretitulo">Para quem é</span>
+        <h2>Você quer cuidar do sorriso, <em>mas não quer uma consulta corrida.</em></h2>
+      </div>
+      <div class="motivos">
+        <div><span class="circulo"><svg class="icone" width="20" height="20" aria-hidden="true"><use href="#i-cronometro"/></svg></span> <p>Talvez você esteja adiando a ida ao dentista.</p></div>
+        <div><span class="circulo"><svg class="icone" width="20" height="20" aria-hidden="true"><use href="#i-camera"/></svg></span> <p>Talvez algo na cor ou no formato dos dentes incomode nas fotos.</p></div>
+        <div><span class="circulo"><svg class="icone" width="20" height="20" aria-hidden="true"><use href="#i-pergunta"/></svg></span> <p>Ou talvez você só queira entender o que precisa ser feito antes de decidir.</p></div>
+      </div>
+      <p class="fecho">É para isso que a avaliação existe.</p>
+    </div>
+  </section>
+
+  <!-- Prevenção e clínica geral -->
+  <section id="prevencao" class="prevencao container">
+    <div class="prevencao-topo">
+      <div>
+        <h2>Prevenção e clínica geral</h2>
+        <p>Para cuidar da saúde da boca no dia a dia.</p>
+      </div>
+      <a class="link-seta" href="https://wa.me/5511974538751?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20tenho%20interesse%20nos%20servi%C3%A7os%20da%20Dra.%20Marina." target="_blank" rel="noopener">Agendar avaliação <svg class="icone" width="18" height="18" aria-hidden="true"><use href="#i-seta"/></svg></a>
+    </div>
+    <div class="servicos">
+      <div class="servico">
+        <div class="servico-topo"><svg class="icone" width="40" height="40" aria-hidden="true"><use href="#i-gota"/></svg> <h3>Limpeza</h3></div>
+        <p>Remove placa e tártaro e ajuda a manter gengiva e dentes saudáveis.</p>
+      </div>
+      <div class="servico">
+        <div class="servico-topo"><svg class="icone" width="40" height="40" aria-hidden="true"><use href="#i-escudo"/></svg> <h3>Restauração</h3></div>
+        <p>Repara dentes com cárie ou desgaste.</p>
+      </div>
+      <div class="servico">
+        <div class="servico-topo"><svg class="icone" width="40" height="40" aria-hidden="true"><use href="#i-canal"/></svg> <h3>Tratamento de canal</h3></div>
+        <p>Trata a parte interna do dente quando há infecção ou inflamação.</p>
+      </div>
+      <div class="servico urgencias">
+        <div class="servico-topo"><svg class="icone" width="36" height="36" aria-hidden="true"><use href="#i-telefone"/></svg> <h3>Urgências</h3></div>
+        <p>Dor de dente, dente quebrado, trauma ou abscesso? Ligue para o consultório: <a href="tel:+5511967956157">(11) 96795-6157</a>.</p>
+        <p class="nota">Atendimento de segunda a sexta, das 9h às 18h. Fora desse horário, em casos graves, procure um pronto atendimento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section id="como-funciona" class="como container">
+    <div class="cabecalho">
+      <span class="sobretitulo tracos">Como funciona</span>
+      <h2>Três passos <em>até o seu plano</em></h2>
+    </div>
+    <ol class="passos">
+      <li>
+        <span class="circulo" aria-hidden="true">1</span>
+        <h3>Agende</h3>
+        <p>Sua avaliação por telefone, Instagram ou Google.</p>
+      </li>
+      <li>
+        <span class="circulo" aria-hidden="true">2</span>
+        <h3>Converse e seja examinado</h3>
+        <p>Você conta o que incomoda e a Dra. Marina faz o exame clínico.</p>
+      </li>
+      <li>
+        <span class="circulo" aria-hidden="true">3</span>
+        <h3>Receba seu plano</h3>
+        <p>Você entende as opções indicadas para o seu caso.</p>
+      </li>
+    </ol>
+    <a class="botao botao-primario" href="https://wa.me/5511974538751?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20tenho%20interesse%20nos%20servi%C3%A7os%20da%20Dra.%20Marina." target="_blank" rel="noopener">Agendar minha avaliação <svg class="icone" width="18" height="18" aria-hidden="true"><use href="#i-seta"/></svg></a>
+  </section>
+
+  <!-- Perguntas frequentes -->
+  <section id="duvidas" class="duvidas container">
+    <div class="cabecalho">
+      <span class="sobretitulo tracos">Perguntas frequentes</span>
+      <h2>Suas dúvidas, <em>respondidas</em></h2>
+    </div>
+    <div class="perguntas">
+      <div>
+        <h3>O que acontece na primeira consulta?</h3>
+        <p>É uma avaliação completa do seu caso. A Dra. Marina entende sua necessidade, faz o exame clínico e elabora um plano de tratamento individualizado.</p>
+      </div>
+      <div>
+        <h3>Quanto custa o tratamento?</h3>
+        <p>Depende do caso de cada paciente e é informado após a avaliação.</p>
+      </div>
+      <div>
+        <h3>Vocês atendem convênio?</h3>
+        <p>Sim, Sul América e Bradesco.</p>
+      </div>
+      <div>
+        <h3>Quanto tempo dura o tratamento?</h3>
+        <p>Varia de pessoa para pessoa. A avaliação é o ponto de partida para entender o seu caso.</p>
+      </div>
+      <div>
+        <h3>Atendem aos fins de semana?</h3>
+        <p>Não. O atendimento é de segunda a sexta, das 9h às 18h.</p>
+      </div>
+      <div>
+        <h3>E se eu precisar remarcar?</h3>
+        <p>Avise com pelo menos 24 horas de antecedência, para o horário ser oferecido a outro paciente. Imprevistos graves são tratados como exceção.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="contato">
+    <div class="contato-faixa escuro">
+      <div class="contato-corpo">
+        <div class="contato-texto">
+          <span class="sobretitulo traco">Agende sua avaliação</span>
+          <h2>Seu próximo passo é <em>entender o seu caso.</em></h2>
+          <p>Agende a avaliação e converse com calma sobre o seu sorriso.</p>
+          <svg class="icone dente-luz" width="120" height="120" aria-hidden="true"><use href="#i-dente"/></svg>
+        </div>
+        <div class="agenda">
+          <h3><svg class="icone" width="22" height="22" aria-hidden="true"><use href="#i-calendario"/></svg> Marque sua avaliação</h3>
+          <div class="dados">
+            <a href="tel:+5511967956157"><svg class="icone" width="18" height="18" aria-hidden="true"><use href="#i-telefone"/></svg> (11) 96795-6157</a>
+            <a href="https://instagram.com/dramarinadentista" target="_blank" rel="noopener"><svg class="icone" width="18" height="18" aria-hidden="true"><use href="#i-instagram"/></svg> @dramarinadentista</a>
+            <span><svg class="icone" width="18" height="18" aria-hidden="true"><use href="#i-local"/></svg> Rua Lira, 159 - Vila Madalena, São Paulo, SP</span>
+            <span><svg class="icone" width="18" height="18" aria-hidden="true"><use href="#i-relogio"/></svg> Seg a sex, 9h às 18h</span>
+          </div>
+          <a class="botao botao-primario" href="https://wa.me/5511974538751?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20tenho%20interesse%20nos%20servi%C3%A7os%20da%20Dra.%20Marina." target="_blank" rel="noopener">Agendar minha avaliação <svg class="icone" width="18" height="18" aria-hidden="true"><use href="#i-seta"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="container">
+      <span class="marca"><svg class="icone fino" width="26" height="26" aria-hidden="true"><use href="#i-dente"/></svg> <span class="marca-nome">Dra. Marina Costa</span></span>
+      <span>Cirurgiã-dentista · CRO-SP 555999 · Rua Lira, 159 - Vila Madalena, São Paulo, SP</span>
+    </div>
+  </footer>
+</body>
+</html>
